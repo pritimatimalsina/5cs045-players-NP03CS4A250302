@@ -1,0 +1,42 @@
+body {
+    background-color: purple;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: black;
+    text-decoration: underline;
+}
+
+form {
+    padding: 20px;
+}
+
+input, select {
+    padding: 8px;
+    margin: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid black;
+}
+
+a {
+    margin: 5px;
+}
